@@ -5,7 +5,6 @@ Used for Debugging Purposes
 ---
 
 ```sccs
-
 Console-Weather-Application/
 
   .github/
@@ -28,6 +27,8 @@ Console-Weather-Application/
   main.py
   main.spec
   requirements.txt
-
-
 ```
+
+---
+
+_If this is NOT updated or incorrect, shoot an issue with the correct directory paths._
