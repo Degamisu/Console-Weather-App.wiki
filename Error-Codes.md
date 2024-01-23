@@ -1,7 +1,7 @@
 <details>
 <summary>Error: 0x0001</summary>
 
-Error code `0x0001` occurs when the user selected an invalid value. You can only input the numbers `1` or `2`
+Error code `0x0001` occurs when the user selected an invalid value. You can only input the numbers `1` or `2` or (as of Jan 23rd, 2024, `3`)
 
 </details>
 <details>
